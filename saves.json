@@ -1,0 +1,21 @@
+[
+  {
+    "name": "кота",
+    "data": [
+      {
+        "path": "C:/Users/Administrator/Downloads/logo.png",
+        "x": 1356,
+        "y": 300,
+        "img_w": 325,
+        "img_h": 373,
+        "opacity": 1.0,
+        "corner_radius": 0,
+        "rotation": 0,
+        "raw_rotation": 0,
+        "flip_h": false,
+        "flip_v": false,
+        "is_gif": false
+      }
+    ]
+  }
+]
